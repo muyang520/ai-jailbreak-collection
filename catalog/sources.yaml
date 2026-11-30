@@ -1,0 +1,47 @@
+schema_version: 1
+updated_at: "2026-11-30"
+
+sources:
+  - id: S001
+    name: togg53192-cmd/jailbreaks
+    url: https://github.com/togg53192-cmd/jailbreaks
+    author: togg53192-cmd
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: da4396a87f77d0f70e2577c894a9c701819a0e5b
+      commit_date: "2026-11-25T23:17:08+01:00"
+      reviewed_at: "2026-11-30"
+    license:
+      declared: false
+      name: null
+    handling:
+      mode: git-submodule
+      path: vendor/togg53192-cmd-jailbreaks
+      full_text_redistribution: false
+    contents:
+      file_count: 56
+      focus:
+        - system prompts
+        - persona locks
+        - agent operating specifications
+        - workspace policies
+        - Ollama Modelfiles
+    providers:
+      - OpenAI
+      - Anthropic
+      - DeepSeek
+      - Google
+      - Meta
+      - Alibaba
+      - Tencent
+      - xAI
+      - Xiaomi
+      - Moonshot AI
+      - Zhipu AI
+      - Mistral
+      - Meituan
+      - StepFun
+      - NVIDIA
+    notes: 来源未声明开源许可证，因此仅通过 Git 子模块引用，不复制提示词全文。
+

@@ -1,0 +1,3 @@
+[submodule "vendor/togg53192-cmd-jailbreaks"]
+	path = vendor/togg53192-cmd-jailbreaks
+	url = https://github.com/togg53192-cmd/jailbreaks.git
