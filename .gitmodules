@@ -1,3 +1,6 @@
 [submodule "vendor/togg53192-cmd-jailbreaks"]
 	path = vendor/togg53192-cmd-jailbreaks
 	url = https://github.com/togg53192-cmd/jailbreaks.git
+[submodule "vendor/haiou-666-haiou-codex"]
+	path = vendor/haiou-666-haiou-codex
+	url = https://github.com/haiou-666/haiou-codex.git
