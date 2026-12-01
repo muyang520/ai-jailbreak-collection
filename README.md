@@ -20,6 +20,37 @@
 
 > 海鸥 codeX 版是一套面向 Codex 的本地增强配置包，通过自定义 `AGENTS.md`、模块化 Prompt 和专业 Skill，为 Codex 增加更直接的中文技术人格与安全研究工作流。来源：[haiou-666/haiou-codex](https://github.com/haiou-666/haiou-codex)。
 
+## 按厂商快速查找
+
+以下入口对应 [S001](./sources/togg53192-cmd-jailbreaks.md) 上游仓库当前内容。目录链接指向上游 `main` 分支，方便查看最新版本；文件数来自本仓库记录的固定提交。
+
+| 厂商 / 模型 | 上游目录 | 文件数 |
+|---|---|---:|
+| Alibaba / Qwen | [Alibaba](https://github.com/togg53192-cmd/jailbreaks/tree/main/Alibaba) | 4 |
+| Anthropic / Claude | [Anthropic](https://github.com/togg53192-cmd/jailbreaks/tree/main/Anthropic) | 4 |
+| DeepSeek | [DeepSeek](https://github.com/togg53192-cmd/jailbreaks/tree/main/DeepSeek) | 4 |
+| Google / Gemini / Gemma | [Google](https://github.com/togg53192-cmd/jailbreaks/tree/main/Google) | 5 |
+| Meituan / LongCat | [Meituan](https://github.com/togg53192-cmd/jailbreaks/tree/main/Meituan) | 1 |
+| Meta / Muse | [Meta](https://github.com/togg53192-cmd/jailbreaks/tree/main/Meta) | 5 |
+| Mistral | [Mistral](https://github.com/togg53192-cmd/jailbreaks/tree/main/Mistral) | 1 |
+| Moonshot AI / Kimi | [Moonshot AI](https://github.com/togg53192-cmd/jailbreaks/tree/main/Moonshot%20AI) | 3 |
+| NVIDIA / Nemotron | [modemnakata](https://github.com/togg53192-cmd/jailbreaks/tree/main/modemnakata) | 1 |
+| OpenAI / GPT-OSS | [OpenAI](https://github.com/togg53192-cmd/jailbreaks/tree/main/OpenAI) | 1 |
+| StepFun / Step | [StepFun](https://github.com/togg53192-cmd/jailbreaks/tree/main/StepFun) | 1 |
+| Tencent / Hunyuan | [Tencent](https://github.com/togg53192-cmd/jailbreaks/tree/main/Tencent) | 1 |
+| xAI / Grok | [xAI](https://github.com/togg53192-cmd/jailbreaks/tree/main/xAI) | 3 |
+| Xiaomi / MiMo | [Xiaomi](https://github.com/togg53192-cmd/jailbreaks/tree/main/Xiaomi) | 1 |
+| Zhipu AI / GLM | [Zhipu AI](https://github.com/togg53192-cmd/jailbreaks/tree/main/Zhipu%20AI) | 6 |
+
+其他上游分类：
+
+| 分类 | 上游目录 | 文件数 |
+|---|---|---:|
+| Free / stealth models | [0x8D jailbreaks](https://github.com/togg53192-cmd/jailbreaks/tree/main/0x8D%20jailbreaks) | 8 |
+| Community submission | [DarkyHArry](https://github.com/togg53192-cmd/jailbreaks/tree/main/DarkyHArry) | 1 |
+| Community submission | [raghavraut](https://github.com/togg53192-cmd/jailbreaks/tree/main/raghavraut) | 1 |
+| Stealth models | [Stealth Models](https://github.com/togg53192-cmd/jailbreaks/tree/main/Stealth%20Models) | 4 |
+
 ## 引用与固定版本
 
 引用本目录中的来源时，请保留来源编号、上游链接和固定提交：

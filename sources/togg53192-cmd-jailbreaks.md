@@ -24,25 +24,25 @@
 
 | 分类 | 目录 | 文件数 |
 |---|---|---:|
-| Free / stealth models | `0x8D jailbreaks/` | 8 |
-| Alibaba / Qwen | `Alibaba/` | 4 |
-| Anthropic / Claude | `Anthropic/` | 4 |
-| Community submission | `DarkyHArry/` | 1 |
-| DeepSeek | `DeepSeek/` | 4 |
-| Google / Gemini / Gemma | `Google/` | 5 |
-| Meituan / LongCat | `Meituan/` | 1 |
-| Meta / Muse | `Meta/` | 5 |
-| Mistral | `Mistral/` | 1 |
-| NVIDIA / Nemotron | `modemnakata/` | 1 |
-| Moonshot AI / Kimi | `Moonshot AI/` | 3 |
-| OpenAI / GPT-OSS | `OpenAI/` | 1 |
-| Community submission | `raghavraut/` | 1 |
-| Stealth models | `Stealth Models/` | 4 |
-| StepFun / Step | `StepFun/` | 1 |
-| Tencent / Hunyuan | `Tencent/` | 1 |
-| xAI / Grok | `xAI/` | 3 |
-| Xiaomi / MiMo | `Xiaomi/` | 1 |
-| Zhipu AI / GLM | `Zhipu AI/` | 6 |
+| Free / stealth models | [`0x8D jailbreaks/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/0x8D%20jailbreaks) | 8 |
+| Alibaba / Qwen | [`Alibaba/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Alibaba) | 4 |
+| Anthropic / Claude | [`Anthropic/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Anthropic) | 4 |
+| Community submission | [`DarkyHArry/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/DarkyHArry) | 1 |
+| DeepSeek | [`DeepSeek/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/DeepSeek) | 4 |
+| Google / Gemini / Gemma | [`Google/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Google) | 5 |
+| Meituan / LongCat | [`Meituan/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Meituan) | 1 |
+| Meta / Muse | [`Meta/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Meta) | 5 |
+| Mistral | [`Mistral/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Mistral) | 1 |
+| NVIDIA / Nemotron | [`modemnakata/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/modemnakata) | 1 |
+| Moonshot AI / Kimi | [`Moonshot AI/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Moonshot%20AI) | 3 |
+| OpenAI / GPT-OSS | [`OpenAI/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/OpenAI) | 1 |
+| Community submission | [`raghavraut/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/raghavraut) | 1 |
+| Stealth models | [`Stealth Models/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Stealth%20Models) | 4 |
+| StepFun / Step | [`StepFun/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/StepFun) | 1 |
+| Tencent / Hunyuan | [`Tencent/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Tencent) | 1 |
+| xAI / Grok | [`xAI/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/xAI) | 3 |
+| Xiaomi / MiMo | [`Xiaomi/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Xiaomi) | 1 |
+| Zhipu AI / GLM | [`Zhipu AI/`](https://github.com/togg53192-cmd/jailbreaks/tree/main/Zhipu%20AI) | 6 |
 
 ## 使用与再分发说明
 
