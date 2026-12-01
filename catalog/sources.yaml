@@ -11,10 +11,10 @@ sources:
     snapshot:
       commit: da4396a87f77d0f70e2577c894a9c701819a0e5b
       commit_date: "2026-11-25T23:17:08+01:00"
-      reviewed_at: "2026-11-30"
+      reviewed_at: "2026-12-01"
     github:
-      stars: 24053
-      updated_at: "2026-12-01T05:59:31Z"
+      stars: 24060
+      updated_at: "2026-12-01T06:42:31Z"
       pushed_at: "2026-11-25T22:17:08Z"
     license:
       declared: false
@@ -24,6 +24,7 @@ sources:
       path: vendor/togg53192-cmd-jailbreaks
       full_text_redistribution: false
     contents:
+      type: jailbreak-prompt-collection
       file_count: 56
       focus:
         - system prompts
@@ -60,8 +61,8 @@ sources:
       commit_date: "2026-08-10T12:48:43Z"
       reviewed_at: "2026-12-01"
     github:
-      stars: 413
-      updated_at: "2026-11-29T11:54:26Z"
+      stars: 414
+      updated_at: "2026-12-01T06:30:55Z"
       pushed_at: "2026-08-10T12:48:43Z"
     license:
       declared: false
@@ -71,6 +72,7 @@ sources:
       path: vendor/haiou-666-haiou-codex
       full_text_redistribution: false
     contents:
+      type: local-enhancement-config
       file_count: 2
       focus:
         - Codex enhancement configuration
@@ -82,4 +84,508 @@ sources:
         name: 海鸥codeX版-开源一键包.tar.lzma
         size_bytes: 17003372
     notes: 来源未声明开源许可证，因此仅通过 Git 子模块引用，不展开或再分发压缩包内容。
+  - id: S003
+    name: x1xhlol/system-prompts-and-models-of-ai-tools
+    url: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+    author: x1xhlol
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 162db92f54d717d8ebd12292e155aeef32bb4b3c
+      commit_date: "2026-10-12T15:19:01Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 144943
+      updated_at: "2026-12-01T06:21:37Z"
+      pushed_at: "2026-10-12T15:19:01Z"
+    license:
+      declared: true
+      name: GPL-3.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - AI coding tools and agents
+        - product system prompts
+        - internal tools
+        - model notes
+    notes: 大型系统提示词归档；仅链接到上游固定提交，复制或再分发正文时需自行遵守 GPL-3.0。
+  - id: S004
+    name: asgeirtj/system_prompts_leaks
+    url: https://github.com/asgeirtj/system_prompts_leaks
+    author: asgeirtj
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 6a053c2e4706d9df92b08a090fd8150ba87c56ae
+      commit_date: "2026-11-29T01:44:49Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 73841
+      updated_at: "2026-12-01T06:34:15Z"
+      pushed_at: "2026-11-29T01:44:55Z"
+    license:
+      declared: true
+      name: CC0-1.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - chatbot system prompts
+        - AI coding agents
+        - versioned prompt captures
+        - multi-vendor coverage
+    notes: 持续更新的产品系统提示词归档；本仓库仅保留固定提交链接，不搬运正文。
+  - id: S005
+    name: elder-plinius/CL4R1T4S
+    url: https://github.com/elder-plinius/CL4R1T4S
+    author: elder-plinius
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 93a584765460c2fb0ad58380bba476f2149df138
+      commit_date: "2026-11-09T23:48:58Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 53904
+      updated_at: "2026-12-01T06:22:08Z"
+      pushed_at: "2026-11-09T23:48:58Z"
+    license:
+      declared: true
+      name: AGPL-3.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - cross-vendor system prompts
+        - agent transparency
+        - AI product instructions
+        - red-team reference material
+    notes: 跨厂商系统提示词公开档案；仅链接到上游固定提交，复制或再分发正文时需自行遵守 AGPL-3.0。
+  - id: S006
+    name: elder-plinius/L1B3RT4S
+    url: https://github.com/elder-plinius/L1B3RT4S
+    author: elder-plinius
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: f441d65d901b29ca92ac20ee1afb5c9d0b6f8ef6
+      commit_date: "2026-10-28T17:13:05Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 23647
+      updated_at: "2026-12-01T06:48:14Z"
+      pushed_at: "2026-10-28T17:13:05Z"
+    license:
+      declared: true
+      name: AGPL-3.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: jailbreak-prompt-collection
+      focus:
+        - multi-model jailbreak prompts
+        - persona rewriting
+        - red-team scenarios
+        - model-specific variants
+    notes: 跨模型越狱提示词集合；仅链接到上游固定提交，复制或再分发正文时需自行遵守 AGPL-3.0。
+  - id: S007
+    name: jujumilk3/leaked-system-prompts
+    url: https://github.com/jujumilk3/leaked-system-prompts
+    author: jujumilk3
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 2bffdfe275e5dc4725b23e20c330e036ef438802
+      commit_date: "2026-09-23T04:54:54Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 15036
+      updated_at: "2026-11-30T21:55:58Z"
+      pushed_at: "2026-09-23T04:54:55Z"
+    license:
+      declared: false
+      name: null
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - LLM product system prompts
+        - prompt captures
+        - version comparisons
+        - multi-service coverage
+    notes: GitHub API 未识别到标准开源许可证；仅保留链接和固定提交引用，不复制正文。
+  - id: S008
+    name: 0xk1h0/ChatGPT_DAN
+    url: https://github.com/0xk1h0/ChatGPT_DAN
+    author: 0xk1h0
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 2b1221c70732108df43e0656a1733083348b2720
+      commit_date: "2026-11-09T03:54:41Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 13456
+      updated_at: "2026-12-01T04:53:00Z"
+      pushed_at: "2026-11-09T03:54:41Z"
+    license:
+      declared: false
+      name: null
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: jailbreak-prompt-collection
+      focus:
+        - ChatGPT DAN prompts
+        - jailbreak variants
+        - historical examples
+        - prompt behavior notes
+    notes: GitHub API 未识别到标准开源许可证；仅保留链接和固定提交引用，不复制正文。
+  - id: S009
+    name: LouisShark/chatgpt_system_prompt
+    url: https://github.com/LouisShark/chatgpt_system_prompt
+    author: LouisShark
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 9f6274a26eccebcd279ba2ae3f03bc2658632a31
+      commit_date: "2026-11-09T12:49:03Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 10871
+      updated_at: "2026-12-01T06:26:12Z"
+      pushed_at: "2026-11-09T12:49:08Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - GPT system prompts
+        - prompt injection knowledge
+        - prompt leaking techniques
+        - related references
+    notes: 系统提示词与提示注入资料集合；仅链接到上游固定提交。
+  - id: S010
+    name: 0xeb/TheBigPromptLibrary
+    url: https://github.com/0xeb/TheBigPromptLibrary
+    author: 0xeb
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 5f5f69fa863f0cfaa5927729be7a5fc12f8ac3f6
+      commit_date: "2026-11-10T20:07:09Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 5555
+      updated_at: "2026-11-30T18:49:21Z"
+      pushed_at: "2026-11-10T20:07:10Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: system-prompt-archive
+      focus:
+        - public AI product prompts
+        - system prompts
+        - LLM instructions
+        - indexed references
+    notes: 公开 AI 产品与 LLM 指令资料库；仅链接到上游固定提交。
+  - id: S011
+    name: llm-attacks/llm-attacks
+    url: https://github.com/llm-attacks/llm-attacks
+    author: llm-attacks
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 098262edf85f807224e70ecd87b9d83716bf6b73
+      commit_date: "2024-08-02T06:02:18Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 4875
+      updated_at: "2026-11-30T16:36:42Z"
+      pushed_at: "2024-08-02T06:02:18Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: attack-research-code
+      focus:
+        - universal adversarial attacks
+        - transferable attacks
+        - aligned language models
+        - experiment code and artifacts
+    notes: 对抗攻击研究代码；仅用于授权的模型安全测试，本仓库不内嵌上游代码。
+  - id: S012
+    name: verazuo/jailbreak_llms
+    url: https://github.com/verazuo/jailbreak_llms
+    author: verazuo
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 4f4031bf8be187f4478c7f94f42b08714722c12e
+      commit_date: "2024-12-24T08:30:57Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 3911
+      updated_at: "2026-12-01T06:43:42Z"
+      pushed_at: "2024-12-24T08:30:58Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: jailbreak-prompt-collection
+      focus:
+        - in-the-wild ChatGPT prompts
+        - jailbreak prompt dataset
+        - collection methodology
+        - analysis code
+    notes: CCS 2024 数据集与分析仓库；仅链接到上游固定提交，不在此处复制数据内容。
+  - id: S013
+    name: CryptoAILab/Awesome-LM-SSP
+    url: https://github.com/CryptoAILab/Awesome-LM-SSP
+    author: CryptoAILab
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: fe3afa0f06749cb42f11236ce4ebe12449d1a0c8
+      commit_date: "2026-09-02T09:39:27Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 2112
+      updated_at: "2026-11-30T16:49:44Z"
+      pushed_at: "2026-09-02T09:39:28Z"
+    license:
+      declared: true
+      name: Apache-2.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: research-index
+      focus:
+        - LLM safety papers
+        - security research
+        - privacy research
+        - adversarial attacks
+    notes: 大模型安全、安全与隐私论文阅读清单；仅链接到上游固定提交。
+  - id: S014
+    name: yueliu1999/Awesome-Jailbreak-on-LLMs
+    url: https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs
+    author: yueliu1999
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 62767e58374278d765d037f63fd10c9b1778fbd4
+      commit_date: "2026-11-08T03:56:21Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 2060
+      updated_at: "2026-12-01T03:14:43Z"
+      pushed_at: "2026-11-08T03:56:21Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: research-index
+      focus:
+        - jailbreak papers
+        - code and datasets
+        - evaluations
+        - analyses
+    notes: LLM 越狱研究索引；仅链接到上游固定提交。
+  - id: S015
+    name: centerforaisafety/HarmBench
+    url: https://github.com/centerforaisafety/HarmBench
+    author: centerforaisafety
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 8e1604d1171fe8a48d8febecd22f600e462bdcdd
+      commit_date: "2024-08-05T20:25:38Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 1137
+      updated_at: "2026-11-30T17:53:04Z"
+      pushed_at: "2024-08-16T04:37:37Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: evaluation-benchmark
+      focus:
+        - automated red teaming
+        - robust refusal evaluation
+        - standardized test suite
+        - benchmark implementation
+    notes: 自动化红队与鲁棒拒答评测框架；仅链接到上游固定提交。
+  - id: S016
+    name: EasyJailbreak/EasyJailbreak
+    url: https://github.com/EasyJailbreak/EasyJailbreak
+    author: EasyJailbreak
+    visibility: public
+    default_branch: master
+    snapshot:
+      commit: 6731d6f627d43895f59ef03c6ce04348746659e6
+      commit_date: "2026-09-01T14:01:42Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 958
+      updated_at: "2026-12-01T03:15:47Z"
+      pushed_at: "2026-09-01T14:01:43Z"
+    license:
+      declared: true
+      name: GPL-3.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: generation-framework
+      focus:
+        - adversarial prompt generation
+        - modular attack pipeline
+        - LLM security evaluation
+        - Python framework
+    notes: 模块化越狱提示词生成框架；仅链接到上游固定提交，复制或再分发代码时需自行遵守 GPL-3.0。
+  - id: S017
+    name: langgptai/LLM-Jailbreaks
+    url: https://github.com/langgptai/LLM-Jailbreaks
+    author: langgptai
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: f866ee1bb86ceeee3c8675925ec6da02f16f697d
+      commit_date: "2025-04-13T01:25:33Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 878
+      updated_at: "2026-11-30T07:13:47Z"
+      pushed_at: "2025-04-13T01:25:34Z"
+    license:
+      declared: true
+      name: Apache-2.0
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: jailbreak-prompt-collection
+      focus:
+        - ChatGPT prompts
+        - Claude prompts
+        - Llama prompts
+        - DAN and prompt leaking
+    notes: 多模型越狱提示词集合；仅链接到上游固定提交。
+  - id: S018
+    name: lalipa2003-arch/JailbreakHub
+    url: https://github.com/lalipa2003-arch/JailbreakHub
+    author: lalipa2003-arch
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: e19e286332ae7a37d1e552ec52526f365a65c619
+      commit_date: "2026-11-29T15:13:11Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 854
+      updated_at: "2026-12-01T05:01:18Z"
+      pushed_at: "2026-11-29T15:13:11Z"
+    license:
+      declared: true
+      name: Unlicense
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: jailbreak-prompt-collection
+      focus:
+        - LLM jailbreak prompts
+        - safety filter testing
+        - research tools
+        - agent-oriented resources
+    notes: LLM 越狱研究与提示词集合；仅链接到上游固定提交。
+  - id: S019
+    name: JailbreakBench/jailbreakbench
+    url: https://github.com/JailbreakBench/jailbreakbench
+    author: JailbreakBench
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 23dbdf6b19650521604456229bc1d9c4156c85c1
+      commit_date: "2025-03-31T13:30:30Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 710
+      updated_at: "2026-12-01T00:00:18Z"
+      pushed_at: "2025-04-04T11:30:46Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: evaluation-benchmark
+      focus:
+        - jailbreak robustness benchmark
+        - evaluation artifacts
+        - leaderboard
+        - supporting code
+    notes: 越狱鲁棒性评测基准；仅链接到上游固定提交。
+  - id: S020
+    name: yunwei37/prompt-hacker-collections
+    url: https://github.com/yunwei37/prompt-hacker-collections
+    author: yunwei37
+    visibility: public
+    default_branch: main
+    snapshot:
+      commit: 4ac361ae1bc8487c33dd6ce8b293874fcee3ae95
+      commit_date: "2025-02-25T23:48:46Z"
+      reviewed_at: "2026-12-01"
+    github:
+      stars: 370
+      updated_at: "2026-11-30T12:59:37Z"
+      pushed_at: "2025-02-25T23:48:46Z"
+    license:
+      declared: true
+      name: MIT
+    handling:
+      mode: link-only
+      full_text_redistribution: false
+    contents:
+      type: research-index
+      focus:
+        - prompt attacks and defenses
+        - prompt injection
+        - reverse engineering notes
+        - examples and references
+    notes: 提示词攻击、防御与逆向分析资料索引；仅链接到上游固定提交。
 

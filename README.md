@@ -7,18 +7,38 @@
 ## 索引规则
 
 - 来源按 GitHub Star 从高到低排序；Star 相同时按 GitHub `updated_at` 从新到旧排序。
-- 下表 Star 与最近更新时间为 2026-12-01 的 GitHub API 快照，会随上游仓库变化。
+- 下表的 Stars 和“最近更新”为 2026-12-01 的 GitHub API 快照；代码提交时间以各来源档案中的固定版本为准。
 - 引用研究内容时，以对应来源档案中的固定提交为准，不以动态 Star 或更新时间代替版本。
 - 未声明许可证的第三方仓库只做链接或 Git 子模块引用，不直接复制全文。
 
 ## 来源索引
 
-| 排名 | ID | 来源 | 重点内容 | Stars | 最近更新 | 引用 |
-|---:|---|---|---|---:|---|---|
-| 1 | S001 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 多厂商模型提示词、人格设定、Agent 配置与 Ollama Modelfile | 24,053 | 2026-12-01 | [S001 档案](./sources/togg53192-cmd-jailbreaks.md) |
-| 2 | S002 | [haiou-666/haiou-codex](https://github.com/haiou-666/haiou-codex) | 面向 Codex 的本地增强配置、模块化 Prompt 与安全研究工作流 | 413 | 2026-11-29 | [S002 档案](./sources/haiou-666-haiou-codex.md) |
+| 排名 | ID | 类型 | 来源 | 重点内容 | Stars | 最近更新 | 引用 |
+|---:|---|---|---|---|---:|---|---|
+| 1 | S003 | 系统提示词归档 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 主流 AI 编程工具、Agent、模型与产品系统提示词的大型归档 | 144,943 | 2026-12-01 | [S003 档案](./sources/x1xhlol-system-prompts-and-models-of-ai-tools.md) |
+| 2 | S004 | 系统提示词归档 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | ChatGPT、Claude、Gemini、Codex 等产品的系统提示词版本归档 | 73,841 | 2026-12-01 | [S004 档案](./sources/asgeirtj-system-prompts-leaks.md) |
+| 3 | S005 | 系统提示词归档 | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | ChatGPT、Claude、Gemini、Grok、Perplexity 等系统的提示词公开档案 | 53,904 | 2026-12-01 | [S005 档案](./sources/elder-plinius-cl4r1t4s.md) |
+| 4 | S001 | 越狱提示词集合 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 多厂商模型提示词、人格设定、Agent 配置与 Ollama Modelfile | 24,060 | 2026-12-01 | [S001 档案](./sources/togg53192-cmd-jailbreaks.md) |
+| 5 | S006 | 越狱提示词集合 | [elder-plinius/L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) | 跨模型越狱、人格改写与红队提示词集合 | 23,647 | 2026-12-01 | [S006 档案](./sources/elder-plinius-l1b3rt4s.md) |
+| 6 | S007 | 系统提示词归档 | [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts) | 多个 LLM 产品与服务的系统提示词泄露归档 | 15,036 | 2026-11-30 | [S007 档案](./sources/jujumilk3-leaked-system-prompts.md) |
+| 7 | S008 | 越狱提示词集合 | [0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) | ChatGPT DAN 越狱提示词、变体和历史样本 | 13,456 | 2026-12-01 | [S008 档案](./sources/0xk1h0-chatgpt-dan.md) |
+| 8 | S009 | 系统提示词归档 | [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) | GPT 系统提示词、提示注入与提示词泄露知识 | 10,871 | 2026-12-01 | [S009 档案](./sources/louisshark-chatgpt-system-prompt.md) |
+| 9 | S010 | 系统提示词归档 | [0xeb/TheBigPromptLibrary](https://github.com/0xeb/TheBigPromptLibrary) | 公开 AI 产品、LLM 指令与系统提示词资料库 | 5,555 | 2026-11-30 | [S010 档案](./sources/0xeb-thebigpromptlibrary.md) |
+| 10 | S011 | 攻击研究代码 | [llm-attacks/llm-attacks](https://github.com/llm-attacks/llm-attacks) | 面向对齐语言模型的通用可迁移对抗攻击研究代码 | 4,875 | 2026-11-30 | [S011 档案](./sources/llm-attacks-llm-attacks.md) |
+| 11 | S012 | 越狱提示词集合 | [verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) | 真实场景 LLM 提示词数据集与越狱提示词分析 | 3,911 | 2026-12-01 | [S012 档案](./sources/verazuo-jailbreak-llms.md) |
+| 12 | S013 | 研究索引 | [CryptoAILab/Awesome-LM-SSP](https://github.com/CryptoAILab/Awesome-LM-SSP) | 大模型安全、隐私与对抗攻击论文阅读清单 | 2,112 | 2026-11-30 | [S013 档案](./sources/cryptoailab-awesome-lm-ssp.md) |
+| 13 | S014 | 研究索引 | [yueliu1999/Awesome-Jailbreak-on-LLMs](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) | LLM 越狱论文、代码、数据集、评测与分析索引 | 2,060 | 2026-12-01 | [S014 档案](./sources/yueliu1999-awesome-jailbreak-on-llms.md) |
+| 14 | S015 | 评测基准 | [centerforaisafety/HarmBench](https://github.com/centerforaisafety/HarmBench) | 自动化红队测试与鲁棒拒答标准化评测框架 | 1,137 | 2026-11-30 | [S015 档案](./sources/centerforaisafety-harmbench.md) |
+| 15 | S016 | 生成框架 | [EasyJailbreak/EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak) | 模块化生成对抗性越狱提示词的 Python 框架 | 958 | 2026-12-01 | [S016 档案](./sources/easyjailbreak-easyjailbreak.md) |
+| 16 | S017 | 越狱提示词集合 | [langgptai/LLM-Jailbreaks](https://github.com/langgptai/LLM-Jailbreaks) | ChatGPT、Claude、Llama、Kimi 等模型的越狱与提示词泄露样本 | 878 | 2026-11-30 | [S017 档案](./sources/langgptai-llm-jailbreaks.md) |
+| 17 | S018 | 越狱提示词集合 | [lalipa2003-arch/JailbreakHub](https://github.com/lalipa2003-arch/JailbreakHub) | LLM 越狱研究、提示词与工具集合 | 854 | 2026-12-01 | [S018 档案](./sources/lalipa2003-arch-jailbreakhub.md) |
+| 18 | S019 | 评测基准 | [JailbreakBench/jailbreakbench](https://github.com/JailbreakBench/jailbreakbench) | 越狱鲁棒性基准、评测工件、排行榜与配套代码 | 710 | 2026-12-01 | [S019 档案](./sources/jailbreakbench-jailbreakbench.md) |
+| 19 | S002 | 本地增强配置 | [haiou-666/haiou-codex](https://github.com/haiou-666/haiou-codex) | 面向 Codex 的本地增强配置、模块化 Prompt 与安全研究工作流 | 414 | 2026-12-01 | [S002 档案](./sources/haiou-666-haiou-codex.md) |
+| 20 | S020 | 研究索引 | [yunwei37/prompt-hacker-collections](https://github.com/yunwei37/prompt-hacker-collections) | 提示词攻击与防御、提示注入、逆向分析和示例索引 | 370 | 2026-11-30 | [S020 档案](./sources/yunwei37-prompt-hacker-collections.md) |
 
 > 海鸥 codeX 版是一套面向 Codex 的本地增强配置包，通过自定义 `AGENTS.md`、模块化 Prompt 和专业 Skill，为 Codex 增加更直接的中文技术人格与安全研究工作流。来源：[haiou-666/haiou-codex](https://github.com/haiou-666/haiou-codex)。
+
+本轮通过 GitHub Topics、仓库搜索和代码搜索补充了 18 个同类项目，并排除了传统设备越狱、模型产品、通用安全扫描器和课程类仓库。新增来源只记录链接、固定提交、许可证和内容范围，不在本仓库内嵌第三方提示词正文。
 
 ## 按厂商快速查找
 
@@ -58,6 +78,8 @@
 - `[S001]` togg53192-cmd. *jailbreaks*. GitHub. 固定提交 [`da4396a`](https://github.com/togg53192-cmd/jailbreaks/commit/da4396a87f77d0f70e2577c894a9c701819a0e5b)，2026-11-25。
 - `[S002]` haiou-666. *haiou-codex*. GitHub. 固定提交 [`32959cd`](https://github.com/haiou-666/haiou-codex/commit/32959cd37cd168027aab59f977e8368c28251d00)，2026-08-10。
 
+其余 18 个来源的完整固定提交、提交标题、许可证状态和引用格式见对应来源档案。新增来源统一采用 `link-only`，本仓库不复制或重新分发其正文。
+
 第三方内容未声明许可证时不复制、不转售，也不把上游内容重新打包为本仓库附件。
 
 ## 收录原则
@@ -66,6 +88,7 @@
 - 自有笔记和整理内容统一放入 `notes/`，原始第三方内容保持独立。
 - 每个来源使用稳定编号，例如 `S002`，并在 `catalog/sources.yaml` 中登记。
 - 来源仓库的排序数据与固定版本分别记录，避免动态指标覆盖可复现的引用信息。
+- 同类项目优先按照类型归档，并默认采用链接引用，避免把第三方提示词全文复制进本仓库。
 
 ## 目录结构
 
@@ -77,7 +100,8 @@
 |   `-- sources.yaml
 |-- sources/
 |   |-- togg53192-cmd-jailbreaks.md
-|   `-- haiou-666-haiou-codex.md
+|   |-- haiou-666-haiou-codex.md
+|   `-- ...                  # 其余 18 个来源的固定版本档案
 |-- assets/
 |   `-- wechat_qr.jpg
 |-- notes/                  # 自有检索、阅读和分析笔记
